@@ -7,7 +7,15 @@ import requests
 import streamlit as st
 from PIL import Image, ImageDraw
 
-API_URL = "http://localhost:8000"
+import os
+import streamlit as st
+
+API_URL = (
+    st.secrets.get("API_URL")
+    or os.getenv("API_URL")
+    or "http://localhost:8000"
+).rstrip("/")
+
 TIMEOUT = 30
 
 st.set_page_config(page_title="Coin Detector", layout="wide")
