@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.idea/
+.ipynb_checkpoints/
+data/raw/
+data/processed/
+data/calibration/
+runs/
+*.log
+models/*.pt
+models/*.onnx
+*.env

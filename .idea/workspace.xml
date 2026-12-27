@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="6ee5a255-9dcd-46a1-8382-c5f1ab2280dd" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/DetectionCoins.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DockerFile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/configs/data.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/configs/settings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/calibration/calib_group.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/calibration/calib_single.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/calibration/gt_group.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/calibration/gt_single.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/calibration/test_group/01_5_2_rubles.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/calibration/test_group/02_1_2_rubles.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/calibration/test_group/03_5_1_rubles.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/calibration/test_group/04_5_10_1_rubles.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/calibration/test_group/05_10_1_rubles.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/calibration/test_group/06_2_10_5_rubles.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/calibration/test_group/07_10_5_rubles.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/calibration/test_group/08_10_2_5_rubles.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/calibration/test_group/09_2_1_rubles.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/calibration/test_group/10_2_5_rubles.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/calibration/test_single/01_2rubles.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/calibration/test_single/02_5rubles.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/calibration/test_single/03_10rubles.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/calibration/test_single/04_5rubles.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/calibration/test_single/05_2rubles.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/calibration/test_single/06_5rubles_1998.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/calibration/test_single/07_1rubles.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/calibration/test_single/08_10rubles.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/calibration/test_single/09_10rubles.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/calibration/test_single/10_10rubles.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/api.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/architecture.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/app.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements-api.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/api/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/api/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/api/schemas.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/inference/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/inference/calibration.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/inference/detector.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/inference/measurement.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/training/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/training/calibrated_eval.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/training/evaluate.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/training/metrics.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/training/prepare_data.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/training/train.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/utils/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/utils/io.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/utils/visualization.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_calibration.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_measurement.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_metrics.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="3O1w9tyVIeV7FwGUKI7nuPBEcgx" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Python.jj.executor&quot;: &quot;Run&quot;,
+    &quot;Python.рр.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\PythonProject\DetectionCoins\data\calibration\test_group" />
+      <recent name="D:\PythonProject\DetectionCoins\data\calibration\test_single" />
+      <recent name="D:\PythonProject\DetectionCoins\data\calibration" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-98f27166c754-ba05f1cad1b1-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-242.21829.153" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="6ee5a255-9dcd-46a1-8382-c5f1ab2280dd" name="Changes" comment="" />
+      <created>1798324233108</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798324233108</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
